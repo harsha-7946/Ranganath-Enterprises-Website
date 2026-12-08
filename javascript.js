@@ -14,7 +14,7 @@
     email: "ranganathenterprises.peenya@gmail.com",
     phoneDisplay: "+91 80 2836 4192",
     phoneHref: "tel:+918028364192",
-    leadership: "N. S. Ramesh & N. S. Dayanand",
+    leadership: "N. S. Ramesh",
   };
 
   const HERO_SHOWCASE = [
@@ -646,7 +646,7 @@
               <p class="story-copy">
                 Founded in Peenya 2nd Stage, Bengaluru, Ranganath Enterprises partners with CNC
                 component makers, special-purpose machine builders, and industrial OEMs. Led by
-                N. S. Ramesh &amp; N. S. Dayanand, our shop floor pairs dependable CNC turning and
+                N. S. Ramesh, our shop floor pairs dependable CNC turning and
                 VMC capacity with quiet, transparent communication and timely dispatch.
               </p>
               <div style="margin-top:1.25rem">
@@ -815,8 +815,7 @@
             </h2>
             <p class="story-copy">
               Started in 2002 at Sri Maruthi Industrial Town, Peenya 2nd Stage, Ranganath Enterprises
-              grew alongside Bengaluru’s machine tool and automation ecosystem. Guided by N. S. Ramesh
-              &amp; N. S. Dayanand, our team works closely with design engineers, maintenance heads,
+              grew alongside Bengaluru’s machine tool and automation ecosystem. Guided by N. S. Ramesh, our team works closely with design engineers, maintenance heads,
               and purchasing managers who value parts that drop straight into assembly without rework.
             </p>
             <div class="stats-row">
